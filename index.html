@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aulaflex</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="encabezado-app">
+    <h1>Aulaflex</h1>
+    <nav class="nav-principal" aria-label="Principal">
+      <a href="#catalogo">Inicio</a>
+      <a href="#reservar-sala">Reservar</a>
+      <a href="#confirmacion">Mi sala</a>
+      <a href="#mas">Más</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio-sesion" class="pantalla">
+      <div class="col-datos">
+        <h2>Acceso estudiante</h2>
+        <p class="aviso-plano">Ingresa con tu código universitario para consultar y reservar salas de estudio.</p>
+      </div>
+      <div class="col-contenido">
+        <div class="tarjeta">
+          <label for="codigo-login">Código</label>
+          <input id="codigo-login" type="text" placeholder="Código">
+          <label for="clave-login">Clave</label>
+          <input id="clave-login" type="password" placeholder="Clave">
+          <a class="boton" href="#catalogo">Ingresar</a>
+          <a class="enlace-ayuda" href="#mas">Ayuda</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="catalogo" class="pantalla">
+      <div class="col-datos">
+        <h2>Salas libres</h2>
+        <a class="chip-filtro" href="#catalogo">Disponible</a>
+      </div>
+      <div class="col-contenido">
+        <article class="tarjeta">
+          <h3>Sala B2</h3>
+          <span class="estado estado-libre">Libre ahora</span>
+          <p>6 personas</p>
+          <a class="boton" href="#detalle-sala">Reservar</a>
+        </article>
+        <article class="tarjeta">
+          <h3>Sala C1</h3>
+          <span class="etiqueta-resena">Muy buena</span>
+          <span class="estado estado-error">Ocupada</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="detalle-sala" class="pantalla">
+      <div class="col-datos">
+        <h2>Sala B2</h2>
+        <span class="estado estado-libre">Libre ahora</span>
+        <a class="chip-filtro" href="#catalogo">Disponible</a>
+      </div>
+      <div class="col-contenido">
+        <div class="tarjeta">
+          <p>6 personas</p>
+          <p>Pizarra y TV</p>
+          <span class="etiqueta-resena">Buen audio</span>
+        </div>
+        <div class="tarjeta">
+          <p>Muy comoda</p>
+        </div>
+        <a class="boton" href="#reservar-sala">Elegir sala</a>
+      </div>
+    </section>
+
+    <section id="reservar-sala" class="pantalla">
+      <div class="col-datos">
+        <h2>Reservar Sala B2</h2>
+        <p>Completa los datos para apartar la sala sin cruces de horario.</p>
+      </div>
+      <div class="col-contenido">
+        <div class="tarjeta">
+          <label for="codigo-reserva">Codigo</label>
+          <input id="codigo-reserva" type="text">
+          <label for="fecha-reserva">Fecha</label>
+          <input id="fecha-reserva" type="text">
+          <label for="hora-reserva">Hora</label>
+          <input id="hora-reserva" type="text">
+          <a class="boton" href="#reservar-error">Confirmar</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="reservar-error" class="pantalla" role="alert">
+      <div class="col-datos">
+        <h2>Horario ocupado</h2>
+        <p class="alerta-error">Sala ocupada</p>
+      </div>
+      <div class="col-contenido">
+        <div class="tarjeta tarjeta-error">
+          <h3>Sala B2</h3>
+          <p>16:00</p>
+          <a class="boton" href="#confirmacion">Elegir hora</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="confirmacion" class="pantalla">
+      <div class="col-datos">
+        <h2>Sala B2</h2>
+        <span class="estado estado-libre">Libre ahora</span>
+      </div>
+      <div class="col-contenido">
+        <div class="tarjeta">
+          <p>6 personas</p>
+          <p>16:00</p>
+          <a class="boton" href="#catalogo">Inicio</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="mas" class="pantalla">
+      <div class="col-datos">
+        <h2>Más</h2>
+        <p>Accesos directos del flujo de Aulaflex.</p>
+      </div>
+      <div class="col-contenido">
+        <div class="tarjeta">
+          <a class="boton" href="#inicio-sesion">Acceso estudiante</a>
+          <a class="boton" href="#detalle-sala">Detalle Sala B2</a>
+          <a class="boton" href="#reservar-error">Revisar horario ocupado</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie-app">
+    <p>Aulaflex</p>
+  </footer>
+</body>
+</html>
